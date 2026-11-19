@@ -1,99 +1,55 @@
 <div align="center">
 
-# Carson Michael Haynes
-### Systems Architect · Fullstack Engineer · Autonomous AI & Browser 3D Systems
-**Missoula, Montana** · `_arsoncode` · `CmfH009`
+# Carson Haynes
+### Founder & Lead Security Engineer · AI Systems & Autonomous Infrastructure
+**Missoula, Montana (Remote)** · [Orbit Security](https://cmfh009.github.io/Orbit-Security/) · [LinkedIn](https://www.linkedin.com/in/arsoncarson/) · [Email](mailto:carsonmail009@gmail.com)
 
 [![GitHub followers](https://img.shields.io/github/followers/CmfH009?label=Follow&style=flat-square&color=3b82f6)](https://github.com/CmfH009)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
-[![Stack: Python | TS | Three.js](https://img.shields.io/badge/Core-Python%20%7C%20TypeScript%20%7C%20Three.js-8b5cf6?style=flat-square)](#-technical-stack--core-competencies)
-[![Patch.gg: arsoncode](https://img.shields.io/badge/Patch.gg-arsoncode-10b981?style=flat-square)](https://patch.gg/arsoncode/canine-sanctuary)
+[![Orbit Security](https://img.shields.io/badge/Flagship-Orbit%20Security-10b981?style=flat-square)](https://cmfh009.github.io/Orbit-Security/)
+[![Stack: Python | Go | TypeScript](https://img.shields.io/badge/Core-Python%20%7C%20Go%20%7C%20TypeScript-8b5cf6?style=flat-square)](#-technical-stack--core-competencies)
 
-*Designing sovereign local AI runtimes, hybrid knowledge engines, and WebGPU/Three.js browser games.*
+*Building deterministic AI infrastructure, autonomous security platforms, and verifiable software backed by static analysis and hermetic TDD.*
 
 ---
 
 </div>
 
-## 🌌 High-Impact Ecosystem Showcases
+## Featured Engineering & AI Systems
 
-### 🐾 [Canine Sanctuary](https://patch.gg/arsoncode/canine-sanctuary) ([GitHub](https://github.com/CmfH009/canine-sanctuary))
-> **3D Browser Sanctuary Simulation Published on Patch (`patch.gg`)**
-- **Engine**: Three.js (`0.186.1`), Vite, WebGPU / TSL Fur Shells, PBR Facial Morphs & Cel-Gouache Shaders
-- **Architecture**: Modular compound sanctuary simulation, neural reinforcement & pack dominance resolution, scent-spline advection, and verified Patch release pipeline (`patch.json` / `pch validate`).
-- **Key Milestones**: `v2.7.0` modular compound architecture, async GLB/shader warmup (`compileAsync`), and automated browser telemetry checks.
+### [Orbit Security](https://github.com/CmfH009/Orbit-Security) — External Attack Surface Management & Security Automation
+> **Founder & Lead Security Engineer** · [Live Platform](https://cmfh009.github.io/Orbit-Security/)
+- **Core EASM Engine (`112` Python modules)**: Detects dangling CNAME subdomain takeovers across **52 SaaS signatures / 76 fingerprints**, RFC 7489 DMARC/SPF spoofing, TLS drift, and exposed sensitive paths at a measured **4.1s median active audit** per domain.
+- **CI/CD & Static Enforcement**: Dual-mode composite GitHub Action (`CmfH009/Orbit-Security@v1`) with **SARIF 2.1.0** Code Scanning export, CISA KEV PR gating, and `ast_sentinel` (`ROE-EGRESS-001`, 107/107 modules passing with 0 violations).
+- **Automated VDP Pipeline & Self-Serve Stack**: 45+ enrolled public disclosure scopes with SHA-256 evidence packaging, Stripe Checkout & signed webhooks, white-label ReportLab PDF reports, and Nginx/DNS remediation Fixpacks — verified by **1,900+ automated pytest cases** across 198 test files.
 
-### 🧠 Nova Brain (`nova-brain`)
-> **Sovereign Always-Awake Windows 11 Cognitive Runtime & 3D Desktop Companion**
-- **Stack**: Python 3.14, Ollama (`gemma4` / local models), Win32 API, SQLite WAL, REST/IPC, Three.js HUD
-- **Architecture**: Single-instance Win32 daemon supervisor with P/E-core CPU affinity, HP BIOS/ACPI 4-tier thermal governor, dynamic memory compaction, hippocampal NREM soft-anchor consolidation, and counterfactual REM dreaming.
+### Nova Virtual Brain (`nova-brain`) — Sovereign Local AI Cognitive Runtime & Supervisor
+> **Always-Awake Local AI Runtime (`102` Python modules, `998` automated pytest tests)**
+- **Daemon & Hardware Governors**: Single-instance Win32 mutex arbitration, crash-loop guarded Task Scheduler auto-boot, P-Core/E-Core CPU affinity scheduling, 4-tier ACPI thermal pacing, `EmptyWorkingSet` memory compaction, and RSS canary probes.
+- **Local Inference & Memory**: Subordinated local Ollama model router (`gemma4`, `orbit-coder`, `orbit-thinker`) with TTFT/tok/s telemetry, SQLite WAL event blackboard & sentinel reflex, episodic memory consolidation with Ebbinghaus retention decay, and FastAPI SSE/WebSocket IPC bridges.
 
-### 📓 HyperNote (`agy-notebook`)
-> **Hybrid Cloud & Local NotebookLM Plugin & Knowledge Engine**
-- **Stack**: Python 3.14, FastMCP, SQLite FTS5 + Vector Embeddings, PyMuPDF OCR, Gemini API & Kokoro TTS
-- **Architecture**: Unified cloud/local dispatch router, multimodal document ingestion, entity & timeline graph synthesis, and native MCP server integration for Antigravity CLI (`agy`).
+### [Microgravity (`mg`)](https://github.com/CmfH009/microgravity) — Autonomous AI Agent CLI & Swarm Runtime
+> **Concurrent Go Agent CLI (`254` Go files, `405` automated tests)**
+- **Model Context Protocol (MCP)**: Dynamic MCP server auto-discovery (`mg mcp discover`), stdio JSON-RPC MCP serving (`mg mcp serve`), and lazy/eager tool invocation.
+- **Resilient Routing & Swarms**: Multi-tier local/cloud failover router (Ollama/Gemma ↔ Gemini/Vertex) with daily budget accounting, AST token pruning (`mg compress`), cross-session semantic memory (`mg memory`), Bubbletea TUI (`mg tui`), parallel subagent swarms (`mg swarm`), and chaos/benchmark suites.
+
+### HyperNote & Polyarch — Hybrid RAG FastMCP Server & Adversarial Multi-Agent Verification
+- **HyperNote**: Hybrid Cloud/Local knowledge retrieval engine pairing SQLite FTS5 BM25 lexical search with vector embeddings and PyMuPDF OCR over FastMCP at sub-10ms latency.
+- **Polyarch**: 3-tier hierarchical multi-agent orchestrator with an adversarial "Devil's Advocate" audit layer verifying generated diffs against raw compiler and test logs.
 
 ---
 
-## 🛠️ Technical Stack & Core Competencies
-
-<div align="center">
+## Technical Stack & Core Competencies
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **Languages** | Python 3.14, TypeScript / JavaScript (Node.js), Go, SQL |
-| **3D & Browser Games** | Three.js, WebGPU / TSL Shaders, Vite, Patch (`patch.gg` / `pch`), GLTF/GLB |
-| **Autonomous Systems & AI** | Gemma 4, Google Gemini API, Ollama, FastMCP, Swarm Orchestration, TDD |
-| **Databases & Storage** | SQLite (WAL mode, FTS5, `busy_timeout`), Vector Embeddings, GraphRAG AST |
-| **Frontend & UI** | React, Tailwind CSS, Canvas / WebGL, Textual TUI |
-| **Systems & Tooling** | Windows 11 API (Win32 / ACPI), Docker, Git Conventional Commits, PowerShell |
-
-</div>
+| **AI & Autonomous Systems** | Model Context Protocol (MCP), Multi-Agent Swarms, Local/Cloud Model Routing (Ollama/Gemma/Qwen, Gemini/Vertex), Hybrid RAG (SQLite FTS5 + Vector), Episodic Memory Consolidation, AST Context Compression, Adversarial Verification |
+| **Security & AppSec** | External Attack Surface Management (EASM), Dangling DNS / Subdomain Takeover, RFC 7489 DMARC/SPF/DKIM, SARIF 2.1.0, AST Static Analysis, CISA KEV, Authenticated CORS & VDP Triage, SHA-256 Evidence Packaging |
+| **Languages** | Python (3.13 / 3.14), Go (Golang), TypeScript, JavaScript, SQL, PowerShell, Bash, C# / .NET |
+| **Systems & Infrastructure** | FastAPI (SSE/WebSockets), SQLite WAL, Win32 Process Supervision & ACPI Governors, GitHub Actions CI/CD, Stripe Checkout & Webhooks, Docker, Linux / WSL2, Pytest (Hermetic TDD), ReportLab, Bubbletea TUI, Cobra CLI |
 
 ---
 
-## 🕸️ Knowledge Graph & GraphRAG Architecture
-
-The local development ecosystem is continuously indexed into an empirical **GraphRAG Knowledge Graph**:
-- **Extraction Standard**: 100% Deterministic AST Linkage & Schema Verification
-- **Core Hubs**: `Nova Brain` (cognitive daemon & memory), `HyperNote` (multimodal knowledge graph), `Canine Sanctuary` (3D browser runtime on Patch)
-
-```mermaid
-flowchart LR
-    A[Nova Brain<br/>Local Cognitive Runtime] --> B[FastMCP & EventBus<br/>Signals & State]
-    C[HyperNote<br/>Hybrid Knowledge Engine] --> B
-    B --> D[Canine Sanctuary<br/>Three.js / Patch.gg]
-    B --> E[GraphRAG AST & Empirical TDD]
-```
-
----
-
-## 📡 Active Repository Pulse & Real-Time Telemetry
-> [!NOTE]
-> Last synchronized on **2026-11-18 15:21:31**. Tracks live git branch heads and hardware state across active projects.
-
-### 🖥️ Hardware & Operating Environment
-- **OS**: Windows 11 (10.0.26300)
-- **Logical CPU Cores**: 8
-- **Storage Capacity**: `A:\`: 92.8 GB free (20.9%) · `C:\`: 92.8 GB free (20.9%)
-
-### 📦 Active Repository Milestones
-| Project | Branch | Last Commit | Milestone Summary | Status |
-| :--- | :---: | :---: | :--- | :---: |
-| **antigravity-cli** | `main` | `800852e` (2026-10-10) | Update CHANGELOG.md for 1.3.3 | `clean` |
-| **browser-companion** | `master` | `033c652` (2026-11-09) | feat(companion): add Live Context Anchor Chip and active seat badge | `6 uncommitted changes` |
-| **canine-sanctuary** | `main` | `5af1c2c` (2026-11-18) | perf(shaders): warm up GLBs, fur shells, and bloom passes via compileAsync | `clean` |
-| **dream-rsi** | `main` | `02ab2a6` (2026-09-20) | feat: implement Dream-RSI core framework, replay simulator, and dreaming loop | `clean` |
-| **email-organizer** | `master` | `2ac2a2f` (2026-11-04) | feat: add subject-based rules in ledger and register Orbit Security hierarchy | `13 uncommitted changes` |
-| **gods-eye-view** | `main` | `7aa855c` (2026-09-29) | feat(launcher): add start-gods-eye launchers and screenshot artifact | `1 uncommitted changes` |
-| **microgravity** | `master` | `7bc95da` (2026-11-09) | fix(browser-tool): add resilient Playwright tab lifecycle management, urllib certifi SSL fallback, and clean page destruction | `1 uncommitted changes` |
-| **odysseus** | `dev` | `cfa0363` (2026-10-21) | fix(workspace): handle Windows virtual drive and subst roots in vet_workspace and browse | `1 uncommitted changes` |
-| **orbit-security** | `main` | `8131c4b` (2026-11-17) | fix(threat-radar): skip already-published CVEs in daemon mode | `4 uncommitted changes` |
-| **polyarch** | `main` | `f78cec0` (2026-11-18) | feat(polyarch): initialize git tracking for 3-tier multi-agent engine | `clean` |
-
----
-
-## 📊 Live GitHub Telemetry
+## GitHub Telemetry
 
 <div align="center">
 
@@ -104,6 +60,4 @@ flowchart LR
 
 ---
 
-<div align="center">
-<sub>Engineered with precision, empirical testing, and relentless attention to detail.</sub>
-</div>
+<sub>*Personal hobby outside core AI & security engineering: indie game & 3D graphics prototyping (Three.js / Godot 4 / custom shaders, e.g. [Canine Sanctuary](https://github.com/CmfH009/canine-sanctuary)).*</sub>
