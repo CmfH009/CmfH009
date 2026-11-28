@@ -2,7 +2,7 @@
 
 # Carson Haynes
 ### Founder & Lead Security Engineer · AI Systems & Autonomous Infrastructure
-**Missoula, Montana (Remote)** · [Orbit Security](https://cmfh009.github.io/Orbit-Security/) · [LinkedIn](https://www.linkedin.com/in/arsoncarson/) · [Email](mailto:carsonmail009@gmail.com)
+**Remote** · [Orbit Security](https://cmfh009.github.io/Orbit-Security/)
 
 [![GitHub followers](https://img.shields.io/github/followers/CmfH009?label=Follow&style=flat-square&color=3b82f6)](https://github.com/CmfH009)
 [![Orbit Security](https://img.shields.io/badge/Flagship-Orbit%20Security-10b981?style=flat-square)](https://cmfh009.github.io/Orbit-Security/)
