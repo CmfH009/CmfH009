@@ -3,7 +3,7 @@
 
 r"""
 GitHub Profile README Synchronizer
-Reads active repo milestones from A:\projects (or C:\AgyHut\projects) and
+Reads active repo milestones from C:\AgyHut\projects (or C:\AgyHut\projects) and
 updates CmfH009/README.md idempotently with live repository pulse telemetry.
 """
 
@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 # Add system scripts for profile_extensions
-for candidate in (Path("A:/system/scripts"), Path("C:/AgyHut/system/scripts")):
+for candidate in (Path("C:/AgyHut/system/scripts"), Path("C:/AgyHut/system/scripts")):
     if candidate.exists() and str(candidate) not in sys.path:
         sys.path.insert(0, str(candidate))
 
@@ -30,7 +30,7 @@ def _default_readme_path() -> Path:
     if local_readme.exists():
         return local_readme
     for candidate in (
-        Path("A:/projects/CmfH009/README.md"),
+        Path("C:/AgyHut/projects/CmfH009/README.md"),
         Path("C:/AgyHut/projects/CmfH009/README.md"),
     ):
         if candidate.exists():
