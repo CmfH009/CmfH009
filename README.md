@@ -1,14 +1,14 @@
 <div align="center">
 
 # Carson Haynes
-### Founder & Lead Security Engineer · AI Systems & Autonomous Infrastructure
-**Remote** · [Orbit Security](https://cmfh009.github.io/Orbit-Security/)
+### Founder & Lead Security Engineer · AI Systems, 3D Spatial & Agentic Infrastructure
+**Remote** · [Orbit Security](https://orbit-security.pages.dev/)
 
 [![GitHub followers](https://img.shields.io/github/followers/CmfH009?label=Follow&style=flat-square&color=3b82f6)](https://github.com/CmfH009)
-[![Orbit Security](https://img.shields.io/badge/Flagship-Orbit%20Security-10b981?style=flat-square)](https://cmfh009.github.io/Orbit-Security/)
-[![Stack: Python | Go | TypeScript](https://img.shields.io/badge/Core-Python%20%7C%20Go%20%7C%20TypeScript-8b5cf6?style=flat-square)](#-technical-stack--core-competencies)
+[![Orbit Security](https://img.shields.io/badge/Flagship-Orbit%20Security%20v1.4.0-10b981?style=flat-square)](https://orbit-security.pages.dev/)
+[![Stack: Python | Go | JS/TS](https://img.shields.io/badge/Core-Python%20%7C%20Go%20%7C%20JS%20%7C%20TS-8b5cf6?style=flat-square)](#-technical-stack--core-competencies)
 
-*Building deterministic AI infrastructure, autonomous security platforms, and verifiable software backed by static analysis and hermetic TDD.*
+*Building deterministic AI infrastructure, interactive 3D spatial tools, and autonomous security platforms backed by static analysis and hermetic TDD.*
 
 ---
 
@@ -16,25 +16,25 @@
 
 ## Featured Engineering & AI Systems
 
-### [Orbit Security](https://github.com/CmfH009/Orbit-Security) — External Attack Surface Management & Security Automation
-> **Founder & Lead Security Engineer** · [Live Platform](https://cmfh009.github.io/Orbit-Security/)
-- **Core EASM Engine (`112` Python modules)**: Detects dangling CNAME subdomain takeovers across **52 SaaS signatures / 76 fingerprints**, RFC 7489 DMARC/SPF spoofing, TLS drift, and exposed sensitive paths at a measured **4.1s median active audit** per domain.
-- **CI/CD & Static Enforcement**: Dual-mode composite GitHub Action (`CmfH009/Orbit-Security@v1`) with **SARIF 2.1.0** Code Scanning export, CISA KEV PR gating, and `ast_sentinel` (`ROE-EGRESS-001`, 107/107 modules passing with 0 violations).
-- **Automated VDP Pipeline & Self-Serve Stack**: 45+ enrolled public disclosure scopes with SHA-256 evidence packaging, Stripe Checkout & signed webhooks, white-label ReportLab PDF reports, and Nginx/DNS remediation Fixpacks — verified by **1,900+ automated pytest cases** across 198 test files.
+### [Orbit Security (`v1.4.0`)](https://github.com/CmfH009/Orbit-Security) — External Attack Surface Management & Threat Intelligence
+> **Founder & Lead Security Engineer** · [Live DoH Scanner](https://orbit-security.pages.dev/) · `pip install orbit-security`
+- **Core EASM Engine (`110` Python modules, `1,314+` pytest cases across `145` test files)**: Published to PyPI via OIDC with dual-licensing (`AGPL-3.0-or-later` / offline **Ed25519** commercial keys). Detects dangling CNAME takeovers (**52 SaaS providers / 76 fingerprints**), RFC 7489 DMARC/SPF/CAA spoofing, `crt.sh` CT shadow certs (`--tls-ct`), passive CMS KEV exposure (`--cms-kev`), and exposed `.env`/`.git` assets at a **4.06s median active audit**.
+- **Post-Quantum TLS & Multi-Feed Triage**: Hybrid `X25519MLKEM768` TLS + **CNSA 2.0** crypto-agility checks and `orbit-security triage` fusing **NIST LEV, CISA SSVC, OSV, and ENISA EUVD**. Replaying exploitability grading over 52 audits separated **447/514 findings (87%)** as hygiene noise.
+- **Edge Scanner, CI/CD & Connectors**: Zero-backend RFC-8484 DoH browser scanner (`100/100 Grade A+` headers), composite GitHub Action (`CmfH009/Orbit-Security@v1.4.0`) with SARIF 2.1.0 export, `ast_sentinel` (`ROE-EGRESS-001`, 0 violations), native **MainWP 1.4.0** plugin, BIND/Terraform fixpacks, Stripe Checkout + white-label ReportLab PDFs, and Microgravity patch synthesis.
 
-### Nova Virtual Brain (`nova-brain`) — Sovereign Local AI Cognitive Runtime & Supervisor
-> **Always-Awake Local AI Runtime (`102` Python modules, `998` automated pytest tests)**
-- **Daemon & Hardware Governors**: Single-instance Win32 mutex arbitration, crash-loop guarded Task Scheduler auto-boot, P-Core/E-Core CPU affinity scheduling, 4-tier ACPI thermal pacing, `EmptyWorkingSet` memory compaction, and RSS canary probes.
-- **Local Inference & Memory**: Subordinated local Ollama model router (`gemma4`, `orbit-coder`, `orbit-thinker`) with TTFT/tok/s telemetry, SQLite WAL event blackboard & sentinel reflex, episodic memory consolidation with Ebbinghaus retention decay, and FastAPI SSE/WebSocket IPC bridges.
+### Studio 1 — Browser 3D Spatial Planner, Object Studio & AI Agent Co-Builder
+> **Three.js / Rapier3D WASM / Vite (`87` JS modules, `694` passing Vitest tests across `94` test files)**
+- **3D Spatial Planner**: Interactive browser 3D room planner with a live 2D/3D split-view floorplan editor, polygon/angled-wall rooms, 11 offline CC0 PBR material sets with GPU disposal, 5-phase astronomical lighting, 20 curated CC0 GLB models, live X/Y/Z section cuts, and Rapier3D WASM physics.
+- **Direct-Manipulation 3D Object Studio & Agent Engine**: 64-part hierarchies, pivot points, 3D transform gizmos (raycast picking, grid/face snapping, batched undo), and IndexedDB Asset Vault persistence verified via an external **Blender 5.3 GLB round-trip gate**, paired with a deterministic `studioCommandProtocol` JSON agent engine.
 
 ### [Microgravity (`mg`)](https://github.com/CmfH009/microgravity) — Autonomous AI Agent CLI & Swarm Runtime
-> **Concurrent Go Agent CLI (`254` Go files, `405` automated tests)**
-- **Model Context Protocol (MCP)**: Dynamic MCP server auto-discovery (`mg mcp discover`), stdio JSON-RPC MCP serving (`mg mcp serve`), and lazy/eager tool invocation.
-- **Resilient Routing & Swarms**: Multi-tier local/cloud failover router (Ollama/Gemma ↔ Gemini/Vertex) with daily budget accounting, AST token pruning (`mg compress`), cross-session semantic memory (`mg memory`), Bubbletea TUI (`mg tui`), parallel subagent swarms (`mg swarm`), and chaos/benchmark suites.
+> **Concurrent Go Agent CLI (`303` Go files, `602` Go tests across `133` test files)**
+- **Model Context Protocol (MCP)**: Dynamic MCP auto-discovery (`mg mcp discover`), stdio JSON-RPC serving (`mg mcp serve`), and `defer_loading` + `tool_search` MCP retrieval.
+- **Unified Local/Cloud Routing & Studio TUI v2**: Offline Ollama/GGUF/OpenAI-compatible failover to Gemini with HF Hub GGUF quantization discovery, **Bubble Tea Studio TUI v2** (deadlock-free `Esc`, `Ctrl+S` sessions, `/rewind`, inline diff approval), AST pruning (`mg compress`), semantic memory, worktree swarms (`mg swarm`), and Docker/Moby sandboxes.
 
-### HyperNote & Polyarch — Hybrid RAG FastMCP Server & Adversarial Multi-Agent Verification
-- **HyperNote**: Hybrid Cloud/Local knowledge retrieval engine pairing SQLite FTS5 BM25 lexical search with vector embeddings and PyMuPDF OCR over FastMCP at sub-10ms latency.
-- **Polyarch**: 3-tier hierarchical multi-agent orchestrator with an adversarial "Devil's Advocate" audit layer verifying generated diffs against raw compiler and test logs.
+### Nova Virtual Brain (`nova-brain`), HyperNote & Polyarch
+- **Nova Virtual Brain (`115` Python modules, `1,048` pytest tests)**: Always-awake local AI cognitive runtime & Win32 daemon supervisor with P-Core/E-Core affinity, ACPI thermal/memory governors, local Ollama routing, SQLite WAL event blackboards, and Ebbinghaus episodic memory consolidation.
+- **HyperNote & Polyarch**: Sub-10ms SQLite FTS5 BM25 + vector hybrid RAG over FastMCP and a 3-tier adversarial multi-agent diff verification engine.
 
 ---
 
@@ -42,10 +42,10 @@
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **AI & Autonomous Systems** | Model Context Protocol (MCP), Multi-Agent Swarms, Local/Cloud Model Routing (Ollama/Gemma/Qwen, Gemini/Vertex), Hybrid RAG (SQLite FTS5 + Vector), Episodic Memory Consolidation, AST Context Compression, Adversarial Verification |
-| **Security & AppSec** | External Attack Surface Management (EASM), Dangling DNS / Subdomain Takeover, RFC 7489 DMARC/SPF/DKIM, SARIF 2.1.0, AST Static Analysis, CISA KEV, Authenticated CORS & VDP Triage, SHA-256 Evidence Packaging |
-| **Languages** | Python (3.13 / 3.14), Go (Golang), TypeScript, JavaScript, SQL, PowerShell, Bash, C# / .NET |
-| **Systems & Infrastructure** | FastAPI (SSE/WebSockets), SQLite WAL, Win32 Process Supervision & ACPI Governors, GitHub Actions CI/CD, Stripe Checkout & Webhooks, Docker, Linux / WSL2, Pytest (Hermetic TDD), ReportLab, Bubbletea TUI, Cobra CLI |
+| **AI & Autonomous Systems** | Model Context Protocol (MCP, `defer_loading` / `tool_search`), Multi-Agent Swarms, Local/Cloud Routing (Ollama/Gemma/GGUF, Gemini/Vertex), Hybrid RAG (SQLite FTS5 + Vector), Episodic Memory Consolidation, AST Compression |
+| **Security & AppSec** | EASM, Dangling DNS / Subdomain Takeover, RFC 7489 DMARC/SPF/CAA, Post-Quantum TLS (`X25519MLKEM768`) & CNSA 2.0, NIST LEV / CISA SSVC / OSV / ENISA EUVD, SARIF 2.1.0, AST Static Analysis, Offline Ed25519 |
+| **Languages & 3D Web** | Python (3.13/3.14), Go (Golang), JavaScript (ES Modules), TypeScript, SQL, PowerShell, Bash, Three.js (WebGL), Rapier3D WASM, Blender GLB |
+| **Systems & Infrastructure** | GitHub Actions CI/CD, PyPI OIDC, Cloudflare Pages, FastAPI/SSE, SQLite WAL, Win32 Supervision & ACPI Governors, Stripe Checkout & Webhooks, Docker/Moby, Pytest, Vitest, Bubble Tea TUI, FastMCP |
 
 ---
 
@@ -60,4 +60,4 @@
 
 ---
 
-<sub>*Personal hobby outside core AI & security engineering: indie game & 3D graphics prototyping (Three.js / Godot 4 / custom shaders, e.g. [Canine Sanctuary](https://github.com/CmfH009/canine-sanctuary)).*</sub>
+<sub>*Personal hobby outside core AI & security engineering: indie game & 3D graphics prototyping (Godot 4, WebGL/Three.js, custom shaders).*</sub>
