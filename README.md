@@ -17,7 +17,7 @@
 ## Featured Engineering & AI Systems
 
 ### [Orbit Security (`v1.4.0`)](https://github.com/CmfH009/Orbit-Security) — External Attack Surface Management & Threat Intelligence
-> **Founder & Lead Security Engineer** · [Live DoH Scanner](https://orbit-security.pages.dev/) · `pip install orbit-security`
+> **Founder & Lead Security Engineer** · [Live DoH Scanner](https://orbit-security.pages.dev/) · [Sample Audit PDF](https://github.com/CmfH009/Orbit-Security/blob/main/sample_audit.pdf) · [Curated Security Resources](https://github.com/CmfH009/Orbit-Security/blob/main/docs/SECURITY_RESOURCES.md) · `pip install orbit-security`
 - **Core EASM Engine (`110` Python modules, `1,314+` pytest cases across `145` test files)**: Published to PyPI via OIDC with dual-licensing (`AGPL-3.0-or-later` / offline **Ed25519** commercial keys). Detects dangling CNAME takeovers (**52 SaaS providers / 76 fingerprints**), RFC 7489 DMARC/SPF/CAA spoofing, `crt.sh` CT shadow certs (`--tls-ct`), passive CMS KEV exposure (`--cms-kev`), and exposed `.env`/`.git` assets at a **4.06s median active audit**.
 - **Post-Quantum TLS & Multi-Feed Triage**: Hybrid `X25519MLKEM768` TLS + **CNSA 2.0** crypto-agility checks and `orbit-security triage` fusing **NIST LEV, CISA SSVC, OSV, and ENISA EUVD**. Replaying exploitability grading over 52 audits separated **447/514 findings (87%)** as hygiene noise.
 - **Edge Scanner, CI/CD & Connectors**: Zero-backend RFC-8484 DoH browser scanner (`100/100 Grade A+` headers), composite GitHub Action (`CmfH009/Orbit-Security@v1.4.0`) with SARIF 2.1.0 export, `ast_sentinel` (`ROE-EGRESS-001`, 0 violations), native **MainWP 1.4.0** plugin, BIND/Terraform fixpacks, Stripe Checkout + white-label ReportLab PDFs, and Microgravity patch synthesis.
